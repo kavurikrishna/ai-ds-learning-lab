@@ -221,4 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-# Notebooks ... Thumbs.dbs
+# Notebooks
+.ipynb_checkpoints/
+
+# Raw datasets & trained binaries (link sources in README)
+data/
+*.csv
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+*.pkl
+*.joblib
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
